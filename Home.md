@@ -4,7 +4,8 @@
 本人写完这本书之后，又马不停滴的录制了一套图像处理基础入门的视频教程，本人也要吃饭，所以视频是收费的，当然学习过程中任何问题咨询都是免费服务，每个课程都已经提供了相关源代码、大家可以一边视频一边看代码/敲代码，这样学习效率更快，效果更好。视频课程点击下面地址即可：
 + [数字图像处理-基础入门(Java语言描述)](http://edu.51cto.com/course/course_id-6335.html)
 + [数字图像处理-空间域卷积(Java语言描述)](http://edu.51cto.com/course/course_id-6464.html)
-+ [数字图像处理-二值图像分析(Java语言描述)](http://edu.51cto.com/course/course_id-6901.html)
++ [数字图像处理-二值图像分析(Java语言描述)](http://edu.51cto.com/course/course_id-6901.html) 
+
 由于课程和图书都是基于Java语言描述，所以为了帮助大家更好的理解Swing图形编程，录制了Java图形编程，帮助大家打好基础：
 + [Java图形编程基础入门](http://edu.51cto.com/course/course_id-6592.html)
 
