@@ -11,6 +11,7 @@
 
 如果你已经具备了上述理论知识，学习一种计算机视觉图像处理框架，首选OpenCV，本人精心录制了一套收费课程《OpenCV图像处理》一共35个课时，涵盖了OpenCV图像处理核心功能的API讲解与代码演示，帮助大家在项目中运用OpenCV框架与知识。学习视频教程点击下面地址即可：
 + [OpenCV图像处理教程](http://edu.51cto.com/course/course_id-7521.html)
++ [OpenCV For Android基础入门](http://edu.51cto.com/course/course_id-8012.html)
 
 #图像处理学习群
 此外为了方便广大图像处理爱好者学习与相互技术交流，本人还新建了一个图像处理群，目前里面有
