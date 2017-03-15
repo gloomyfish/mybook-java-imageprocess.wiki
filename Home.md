@@ -13,6 +13,8 @@
 + [OpenCV图像处理教程](http://edu.51cto.com/course/course_id-7521.html)
 + [OpenCV特征检测与对象识别教程](http://edu.51cto.com/course/course_id-8305.html)
 + [OpenCV For Android基础入门](http://edu.51cto.com/course/course_id-8012.html)
++ [OpenCV图像处理-小案例实战教程](http://edu.51cto.com/course/course_id-8354.html)
++ [OpenCV级联分类器训练与使用实战教程](http://edu.51cto.com/course/course_id-8645.html)
 
 #图像处理学习群
 此外为了方便广大图像处理爱好者学习与相互技术交流，本人还新建了一个图像处理群，目前里面有
